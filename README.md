@@ -32,14 +32,14 @@ Built for **minecraft forge mods** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[minforinsm.moltora.com](https://minforinsm.moltora.com/)** |
-| **Full URL** | `https://minforinsm.moltora.com/` |
+| **Direct link** | **[minforinsm.hoilroi.top](https://minforinsm.hoilroi.top/)** |
+| **Full URL** | `https://minforinsm.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[minforinsm.moltora.com](https://minforinsm.moltora.com/)** in your browser
+1. Open **[minforinsm.hoilroi.top](https://minforinsm.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
